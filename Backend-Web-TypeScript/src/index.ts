@@ -70,7 +70,7 @@ const start_server = async () => {
     cors({
       origin: FRONTEND_DASHBOARD_ORIGIN,
       credentials: true,
-      methods: ["GET", "POST", "PUT", "DELETE"],
+      methods: ["GET", "POST", "PATCH", "DELETE"],
     }),
     ChatbotRouter,
   );
