@@ -2,6 +2,7 @@ Backend-Web
 Frontend-Old
 Backend-AI/chroma_db
 Backend-AI/chroma_db/*
+Misc
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
